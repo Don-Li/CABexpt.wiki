@@ -21,9 +21,8 @@
         [summary_81_date.csv, ... ]
     experiment/
         [experiment.py] # Gets copied to each Pi
-        [parameters.csv] # gets copied to each Pi
-        [experiment_manager_all.csv] # Some kind of consolidated experiment manager file
-    logs/
+        [parameters.csv] # Gets copied to each Pi
+    metadata/
         [consolidated log files]
-    summary/
         [consolidated summary files]
+        [experiment_manager_all.csv] # Some kind of consolidated experiment manager file
