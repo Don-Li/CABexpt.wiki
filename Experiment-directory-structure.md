@@ -22,3 +22,7 @@
         log_84.txt
         log_85.txt
         log_86.txt
+    experiment/
+        [experiment.py] # Gets copied to each Pi
+        [parameters.csv] # gets copied to each Pi
+        [experiment_manager_all.csv] # Some kind of consolidated experiment manager file
