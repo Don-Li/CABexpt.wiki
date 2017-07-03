@@ -15,14 +15,15 @@
 # Remote directory structure
     data/
         [data files] # Copy these as they are finished
-    log/
-        log_81.txt
-        log_82.txt
-        log_83.txt
-        log_84.txt
-        log_85.txt
-        log_86.txt
+    subject_files/
+        [log_81.txt, log_82.txt, ... ]
+        [experiment_manager_81.csv, ... ]
+        [summary_81_date.csv, ... ]
     experiment/
         [experiment.py] # Gets copied to each Pi
         [parameters.csv] # gets copied to each Pi
         [experiment_manager_all.csv] # Some kind of consolidated experiment manager file
+    logs/
+        [consolidated log files]
+    summary/
+        [consolidated summary files]
