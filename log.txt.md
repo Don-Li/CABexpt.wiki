@@ -5,3 +5,6 @@ Events:
 * Download a file from the Dropbox
 * Starting the experiment
 * When the parameter files are read
+
+Associated functions:
+* load_params()
