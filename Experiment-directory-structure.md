@@ -22,6 +22,7 @@
     experiment/
         [experiment.py] # Gets copied to each Pi
         [parameters.csv] # Gets copied to each Pi
+        [expt_details.expt] # tells us which files contain the experiment and parameters
     metadata/
         [consolidated log files]
         [consolidated summary files]
