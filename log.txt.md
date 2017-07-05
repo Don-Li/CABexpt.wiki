@@ -4,3 +4,4 @@ Events:
 * Uploading a file to the Dropbox
 * Download a file from the Dropbox
 * Starting the experiment
+* When the parameter files are read
