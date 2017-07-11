@@ -1,6 +1,6 @@
 This is a list of the classes that are used in CABexpt.
 
-**Stimuli and operanda**
+**Stimuli and operanda**  
 `stimulus_operandum`  
 Contains generic information for managing the outputs and inputs. Essentially serves as a virtual class to link the `stimulus` and `operandum` classes.
 
