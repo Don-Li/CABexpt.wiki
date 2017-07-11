@@ -4,7 +4,7 @@ Here you will find all of the functions needed to use the `CABexpt` package.
 ***
 ## **Read the temperature**  
 * Usage  
-    `read_temp()`  
+`read_temp()`  
 * **Description**  
 Make a command line call to read the temperature.  
 * **Value**  
