@@ -19,7 +19,7 @@ Contains generic information for managing the outputs and inputs. Essentially se
 
 ### Attributes
 
----
+
 
 ## `stimulus`  
 ### Description  
@@ -29,7 +29,7 @@ Inherits from `stimulus_operandum`. Used for managing outputs (i.e. keylights).
 
 ### Methods
 
----
+
 
 ## `operandum`  
 ### Description  
@@ -39,7 +39,7 @@ Inherits from `stimulus_operandum`. Used for managing inputs (i.e. response keys
 
 ### Methods  
 
----
+
 ---
 
 # **Event records**  
