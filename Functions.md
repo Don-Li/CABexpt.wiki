@@ -30,7 +30,7 @@ Get the date.
 `get_date_hmdmy()` is mainly for making a nice file name when writing files that need the date in the name.
 ### Value
 `get_date_dmy()` returns the date in dd.mm.yyyy format as a string.  
-`get_date_gm()` return the time in hh.mm (hours and minutes) as a string.  
-`get_date_hmdmy()` return the date and time in hh_mm_dd_mm_yyy format as a string.
+`get_date_gm()` returns the time in hh.mm (hours and minutes) as a string.  
+`get_date_hmdmy()` returns the date and time in hh_mm_dd_mm_yyy format as a string.
 ***
 
