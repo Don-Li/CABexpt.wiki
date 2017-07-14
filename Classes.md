@@ -1,5 +1,7 @@
 This is a list of the classes that are used in CABexpt.
 
+
+
 ---
 ---
 # **Stimuli and operanda**  
@@ -33,12 +35,12 @@ Inherits from `stimulus_operandum`. Used for managing inputs (i.e. response keys
 ---
 ---
 
-## **Event records**  
-### `event_record`  
-**Description**  
-&nbsp;&nbsp;&nbsp;&nbsp; Stores information about what happened during the experiment.  
+# **Event records**  
+## `event_record`  
+### Description
+Stores information about what happened during the experiment.  
 
-**Attributes**
+### Attributes
 * `self.event_record` A list that is appended to for recording a `(event,time)` tuple.
 * `self.subject` A character string containing the subject identifier.
 * `self.experiment_name` A character string containing the experiment name.
@@ -49,8 +51,8 @@ Inherits from `stimulus_operandum`. Used for managing inputs (i.e. response keys
 * `self.file_name` A character string containing the file name for writing the event record to file.
 * `self.extra_events`
 
-**Methods**
+### Methods
 
 
-**Notes**
+### Notes
 * We define the `self.event_record` as a list of tuples instead of having separate lists for the event and the time. This is because constructing and appending a tuple is faster than two appends.
