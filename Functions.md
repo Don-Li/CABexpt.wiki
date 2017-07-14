@@ -1,6 +1,7 @@
 Here you will find all of the functions needed to use the `CABexpt` package.
 
-[Utility](#utility)
+[**Utility functions**](#utility)
+* [`read_temp`](#read-the-temperature)
 
 # Utility
 ***
