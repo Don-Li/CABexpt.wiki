@@ -1,7 +1,12 @@
-Here you will find all of the functions needed to use the `CABexpt` package.
+Here you will find all of the functions needed to use the `CABexpt` package.  
 
-[**Utility functions**](#utility)
-* [`read_temp`](#read-the-temperature)
+[**Utility functions**](#utility)  
+[Temperature](#read-the-temperature)  
+* `read_temp()`  
+
+[Date](#get-the-date)  
+* `get_date_dmy()`  
+* `get_date_hm()`
 
 # Utility
 ***
