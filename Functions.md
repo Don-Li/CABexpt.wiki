@@ -7,6 +7,7 @@ Here you will find all of the functions needed to use the `CABexpt` package.
 [Date](#get-the-date)  
 * `get_date_dmy()`  
 * `get_date_hm()`
+* `get_date_hmdmy()`
 
 # Utility
 ***
@@ -23,10 +24,13 @@ Returns a character string `temp=xx.y'C`, where xx.y is the temperature to one d
 ### Usage
 `get_date_dmy()`  
 `get_date_hm()`  
+`get_date_hmdmy()`  
 ### Description
-Get the date.
+Get the date.  
+`get_date_hmdmy()` is mainly for making a nice file name when writing files that need the date in the name.
 ### Value
-`get_date_dmy()` returns the date in dd.mm.yy format as a string.  
+`get_date_dmy()` returns the date in dd.mm.yyyy format as a string.  
 `get_date_gm()` return the time in hh.mm (hours and minutes) as a string.
+`get_date_hmdmy()` return the date and time in hh_mm_dd_mm_yyy format as a string.
 ***
 
