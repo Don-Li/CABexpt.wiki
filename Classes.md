@@ -5,15 +5,16 @@ This is a list of the classes that are used in CABexpt.
 ## **Stimuli and operanda**  
 
 ### `stimulus_operandum`  
-**Description**  
-&nbsp;&nbsp;&nbsp;&nbsp; Contains generic information for managing the outputs and inputs. Essentially serves as a virtual class to link the `stimulus` and `operandum` classes.  
-**Attributes**
+#### Description
+Contains generic information for managing the outputs and inputs. Essentially serves as a virtual class to link the `stimulus` and `operandum` classes.  
+
+#### Attributes
 
 ---
 
 ### `stimulus`  
-**Description**  
-&nbsp;&nbsp;&nbsp;&nbsp; Inherits from `stimulus_operandum`. Used for managing outputs (i.e. keylights).
+#### Description  
+Inherits from `stimulus_operandum`. Used for managing outputs (i.e. keylights).
 
 **Attributes**
 
