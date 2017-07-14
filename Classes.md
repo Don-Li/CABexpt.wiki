@@ -1,5 +1,12 @@
 This is a list of the classes that are used in CABexpt.
 
+[**Stimuli and operanda**](#stimuli-and-operanda)
+* [`stimulus_operandum`](#stimulus_operandum)
+* [`stimulus`](#stimulus)
+* [`operandum`](#operandum)
+
+[**Event records**](#event-records)
+* [`event_record`](#event_record)
 
 
 ---
