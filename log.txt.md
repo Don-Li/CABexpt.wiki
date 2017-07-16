@@ -7,4 +7,4 @@ Events:
 * When the parameter files are read
 
 Associated functions:
-* load_params()
+* [load_params()](Functions#log_file)
