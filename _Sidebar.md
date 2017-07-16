@@ -2,15 +2,15 @@
 * [Experiment structure](experiment-structure)
 
 # Directory structure  
-* [Directory structure](https://github.com/Don-Li/CABexpt/wiki/Experiment-directory-structure)
+* [Directory structure](experiment-directory-structure)
 
 # Functions  
-* [Function documentation](https://github.com/Don-Li/CABexpt/wiki/Functions)
+* [Function documentation](functions)
 
 # Objects and classes  
-* [Classes](https://github.com/Don-Li/CABexpt/wiki/Classes)
+* [Classes](classes)
 
 # Canonical files  
-* [log.txt](https://github.com/Don-Li/CABexpt/wiki/log.txt)  
-* [*.expt](https://github.com/Don-Li/CABexpt/wiki/*.expt)
+* [log.txt](log.txt)  
+* [*.expt](*.expt)
 
