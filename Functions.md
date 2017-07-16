@@ -1,5 +1,10 @@
 Here you will find all of the functions needed to use the `CABexpt` package.  
 
+[**Log file functions**](#log_file)
+* `update_log( time, entry )`
+* `make_new_log()`
+* `restart_log()`
+
 [**Utility functions**](#utility)  
 [Temperature](#read-the-temperature)  
 * `read_temp()`  
@@ -9,8 +14,25 @@ Here you will find all of the functions needed to use the `CABexpt` package.
 * `get_date_hm()`
 * `get_date_hmdmy()`
 
-# Utility
 ***
+
+# Log file  
+
+## Update the log file:  
+### Usage  
+`update_log( time, entry )`  
+### Description  
+Add an entry to the log file.  
+### Value  
+Writes an entry to the log file, tagged with the time. Function does not return a value.  
+
+
+
+
+***
+
+# Utility
+
 ## Read the temperature
 ### Usage  
 `read_temp()`  
