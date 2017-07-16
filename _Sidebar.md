@@ -1,3 +1,6 @@
+# Experiment structure
+* [Experiment structure](experiment-structure)
+
 # Directory structure  
 * [Directory structure](https://github.com/Don-Li/CABexpt/wiki/Experiment-directory-structure)
 
