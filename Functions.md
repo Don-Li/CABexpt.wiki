@@ -1,6 +1,6 @@
 Here you will find all of the functions needed to use the `CABexpt` package.  
 
-[**Log file functions**](#log_file)
+[**Log file functions**](#log-file)
 * `update_log( time, entry )`
 * `make_new_log()`
 * `restart_log()`
