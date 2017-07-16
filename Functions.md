@@ -17,8 +17,8 @@ Here you will find all of the functions needed to use the `CABexpt` package.
 ***
 
 # Log file  
-
-## Update the log file:  
+See [documentation](https://github.com/Don-Li/CABexpt/wiki/log.txt) to learn more about log files.
+## Update the log file  
 ### Usage  
 `update_log( time, entry )`  
 ### Description  
