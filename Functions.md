@@ -9,7 +9,7 @@ Here you will find all of the functions needed to use the `CABexpt` package.
 [Temperature](#read-the-temperature)  
 * `read_temp()`  
 
-[**Date**](#get-the-date)  
+[Date](#get-the-date)  
 * `get_date_dmy()`  
 * `get_date_hm()`
 * `get_date_hmdmy()`
