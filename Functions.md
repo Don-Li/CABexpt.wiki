@@ -56,3 +56,15 @@ Get the date.
 `get_date_hmdmy()` returns the date and time in hh_mm_dd_mm_yyy format as a string.
 ***
 
+# Reading from file
+
+## Read experiment parameters
+### Usage
+`read_experiment_params( file_name, subject, session )`
+### Description
+Read the .csv file at `file_name` and look for the column with the subject as `subject` and session as `session`.
+The log files are updated if there are errors or if a row that matches `subject` and `session` is found.
+### Details
+The .csv at `file_name` should have one column that has the header "subject" and one that has the header "session". Otherwise errors will be returned and recorded in the log file.
+### Value
+Returns a dictionary with keys `subject`, `session`, and whatever parameter names are in `file_name`. The parameter values are what is specified in `file_name`.
