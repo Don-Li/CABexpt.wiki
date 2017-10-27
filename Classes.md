@@ -11,19 +11,29 @@ This is a list of the classes that are used in CABexpt.
 
 ---
 ---
-# **Stimuli and operanda**  
-
-## `stimulus_operandum`  
+# **Stimuli and operanda**
+## `stimulus_operandum`
 ### Description
-Contains generic information for managing the outputs and inputs. Essentially serves as a virtual class to link the `stimulus` and `operandum` classes.  
+Contains generic information for managing the outputs and inputs. A parent class to the `stimulus` and `operandum` classes.
+
+### Initialisation
+* `stimulus_operandum( definition_dict, pigpio_pi )
+
+### Arguments
+* `definition_dict` a dictionary that maps stimulus names to GPIO pin numbers.
+* `pigpio_pi` a `pigpio.pi` object or a `CABmanager` object.
 
 ### Attributes
+* `self.name_to_number` a `dict` that maps stimulus names to GPIO pin numbers.
+* `self.name_to_number` a `dict` that maps GPIO pin numbers to stimulus names.
+* `self.status` a `dict` that maps stimulus names to their on/off status (1 or 0).
 
-
+### Methods
+No methods for this parent class.
 
 ## `stimulus`  
 ### Description  
-Inherits from `stimulus_operandum`. Used for managing outputs (i.e. keylights).
+Inherits from `stimulus_operandum`. Used for managing outputs (i.e. keylights and hopper).
 
 ### Attributes
 
