@@ -17,30 +17,68 @@ This is a list of the classes that are used in CABexpt.
 Contains generic information for managing the outputs and inputs. A parent class to the `stimulus` and `operandum` classes.
 
 ### Initialisation
-* `stimulus_operandum( definition_dict, pigpio_pi )
+* `stimulus_operandum( definition_dict, pigpio_pi )`
 
 ### Arguments
-* `definition_dict` a dictionary that maps stimulus names to GPIO pin numbers.
-* `pigpio_pi` a `pigpio.pi` object or a `CABmanager` object.
+* `definition_dict`  
+  A dictionary that maps stimulus names to GPIO pin numbers.
+* `pigpio_pi`  
+  A `pigpio.pi` object or a `CABmanager` object.
 
 ### Attributes
-* `self.name_to_number` a `dict` that maps stimulus names to GPIO pin numbers.
-* `self.name_to_number` a `dict` that maps GPIO pin numbers to stimulus names.
-* `self.status` a `dict` that maps stimulus names to their on/off status (1 or 0).
+* `self.name_to_number`  
+  A `dict` that maps stimulus names to GPIO pin numbers.
+* `self.name_to_number`  
+  A `dict` that maps GPIO pin numbers to stimulus names.
+* `self.status`  
+  A `dict` that maps stimulus names to their on/off status (1 or 0).
 
-### Methods
+### Methods  
 No methods for this parent class.
 
+---
 ## `stimulus`  
 ### Description  
 Inherits from `stimulus_operandum`. Used for managing outputs (i.e. keylights and hopper).
 
-### Attributes
+### Initialisation
+* `stimulus( definition_dict, pigpio_pi )`
+
+### Arguments
+* `definition_dict`  
+  A dictionary that maps stimulus names to GPIO pin numbers.
+* `pigpio_pi`  
+  A `pigpio.pi` object or a `CABmanager` object.
+
+
+### Attributes  
+All attributes are inherited from `stimulus_operandum`.  
 
 ### Methods
+#### Method arguments
+* `stimuli` is a `list` containing named outputs.
+* `stimulus` is a `str` naming an output.
+#### Methods
+* `on( stimuli )`  
+  Turn on all outputs named in `stimuli`.
+* `off( stimuli )`
+  Turn off all outputs named in `stimuli`.
+* `on1( stimulus )`
+  Turn on output named by `stimulus`.
+* `off1( stimulus )`
+  Turn off output named by `stimulus`.
+* `read( stimulus )`
+  Read the status of all outputs named in `stimulus`.
+* `read1( stimulus )`
+  Read the status of output named by `stimulus`.
+* `all_off( stimulus )`
+  Turn off all stimuli managed by the `stimulus` object.
+* `all_on( stimulus )`
+  Turn on all stimuli managed by the `stimulus` object.
 
 
 
+---
 ## `operandum`  
 ### Description  
 Inherits from `stimulus_operandum`. Used for managing inputs (i.e. response keys).
@@ -50,6 +88,7 @@ Inherits from `stimulus_operandum`. Used for managing inputs (i.e. response keys
 ### Methods  
 
 
+---
 ---
 
 # **Event records**  
