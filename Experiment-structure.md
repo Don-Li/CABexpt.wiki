@@ -6,7 +6,7 @@ The `CABmanager` object contains session information and sets up the `pigpio` pr
 * Record in log file that the experiment started
 * Read session information (session number), record in log file
 * Start `pigpiod`, record in log file
-* Make `pigpio.pi` object, record in log file
+* Make `pigpio.pi` object, record in log file  
 The `pigpio.pi` object is the interface between Python and the `pigpio` daemon
 * Record subject information
 * Read experiment parameters in parameter file, record in log file
