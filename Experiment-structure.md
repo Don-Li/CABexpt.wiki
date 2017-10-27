@@ -11,27 +11,18 @@ The `pigpio.pi` object is the interface between Python and the `pigpio` daemon
 * Record subject information
 * Read experiment parameters in parameter file, record in log file
 
+# 2. Set up inputs
 
+# 3. Set up outputs
 
-Construct the `stimulus` and `operandum` classes inside the `CABmanager`
-1. Define outputs
-Call the constructor from `CABmanager`
-2. Define inputs
-Call constructor from `CABmanager`
+# 4. Set up event record
 
-Construct the `event_record` class
-1. Call constructor from `event_record`
+# 5. Main loop for the experiment
 
-Reset the session timer
-Make the main loop
-`while things do stuff:`
+# 6. Save event record
 
-Clean up and teardown
-1. Tear down inputs  
-2. Set all outputs to zero
-3. Stop the `pigpio.pi` object
-4. OS call `sudo killall pigpiod`
-
-Save event record
-1. Upload to Dropbox
-2. Update log file
+# 7. Tidy up
+* Turn all outputs off
+* Turn all inputs off
+* CABmanager teardown  
+Stop `pigpio.pi` object, record in log file
