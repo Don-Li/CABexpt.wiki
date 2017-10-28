@@ -1,7 +1,7 @@
 Here you will find all of the functions needed to use the `CABexpt` package.  
 
 [**Log file functions**](#log-file)
-* `update_log( time, entry )`
+* `update_log( time, entry, directory )`
 * `make_new_log()`
 * `restart_log()`
 
@@ -23,9 +23,10 @@ Here you will find all of the functions needed to use the `CABexpt` package.
 See [documentation](https://github.com/Don-Li/CABexpt/wiki/log.txt) to learn more about log files.
 ## Update the log file  
 ### Usage  
-`update_log( time, entry )`  
+`update_log( time, entry, directory )`  
 ### Description  
 Add an entry to the log file.  
+The entry is saved to `directory/log.txt`.
 ### Value  
 Writes an entry to the log file, tagged with the time. Function does not return a value.  
 
