@@ -21,9 +21,9 @@ Contains generic information for managing the outputs and inputs. A parent class
 
 ### Arguments
 * `definition_dict`  
-  A dictionary that maps stimulus names to GPIO pin numbers.
+  * A dictionary that maps stimulus names to GPIO pin numbers.
 * `pigpio_pi`  
-  A `pigpio.pi` object or a `CABmanager` object.
+  * A `pigpio.pi` object or a `CABmanager` object.
 
 ### Attributes
 * `self.name_to_number`  
