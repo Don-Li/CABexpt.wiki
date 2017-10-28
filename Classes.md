@@ -61,19 +61,19 @@ All attributes are inherited from `stimulus_operandum`.
 #### Methods
 * `on( stimuli )`  
   Turn on all outputs named in `stimuli`.
-* `off( stimuli )`
+* `off( stimuli )`  
   Turn off all outputs named in `stimuli`.
-* `on1( stimulus )`
+* `on1( stimulus )`  
   Turn on output named by `stimulus`.
-* `off1( stimulus )`
+* `off1( stimulus )`  
   Turn off output named by `stimulus`.
-* `read( stimulus )`
+* `read( stimulus )`  
   Read the status of all outputs named in `stimulus`.
-* `read1( stimulus )`
+* `read1( stimulus )`  
   Read the status of output named by `stimulus`.
-* `all_off( stimulus )`
+* `all_off( stimulus )`  
   Turn off all stimuli managed by the `stimulus` object.
-* `all_on( stimulus )`
+* `all_on( stimulus )`  
   Turn on all stimuli managed by the `stimulus` object.
 
 
