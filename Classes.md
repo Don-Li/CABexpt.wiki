@@ -132,19 +132,71 @@ None of the `operandum` methods have arguments.
 ### Description
 Stores information about what happened during the experiment.  
 
+### Initialisation
+* `event_record( experiment_name, CABmanager, extra_columns )`
+
+### Arguments
+* `experiment_name`
+  * A `str` naming the experiment.
+* `CABmanager`
+  * A `CABmanager` object. Used for getting session and subject information. Defaults to `None`
+* `extra_columns`
+  * A `list` of `str` naming extra columns in the event record. Defaults to `None`
+
 ### Attributes
-* `self.event_record` A list that is appended to for recording a `(event,time)` tuple.
-* `self.subject` A character string containing the subject identifier.
-* `self.experiment_name` A character string containing the experiment name.
-* `self.start_date` A character string containing the start date for the session.
-* `self.start_time` A character string containing the start time for the session.
-* `self.end_date` A character string containing the end date for the session.
-* `self.end_time` A character string containing the end time for the session.
-* `self.file_name` A character string containing the file name for writing the event record to file.
-* `self.extra_events`
+* `self.event_record`  
+  * A `list`. Initialised as an empty list. 
+* `self.subject`  
+  * A `str` naming the subject  
+* `self.experiment_name`  
+  * A `str` naming the experiment.  
+* `self.start_date`  
+  * A `str` naming the start date for the session.  
+* `self.start_time`  
+  * A `str` naming the start time for the session.    
+* `self.end_date`  
+  * A `str` naming the end date for the session.  
+* `self.end_time`  
+  * A `str` naming the end time for the session.  
+* `self.file_name`  
+  * A `str` naming the file name saving the event record.  
+* `self.extra_events`  
+  * A `list` of `str` naming the names of extra columns.
+* `self.directory`
+  * A `str` naming the directory for saving the event record.
 
 ### Methods
+#### Method arguments
+* `event`
+  * A `str` naming the event to be appended to the end of the event record.
+* `time`
+  * A `str`, `int`, or `float` giving the time to be appended to the end of the event record.
+* `tuple_extra`
+  * A `tuple` containing extra entries to the event record.
+* `directory`
+  * A `str` naming the directory for saving the event record.
+* `extra_array_names`
+  * A `list` containing `str` naming an extra array.
+* `extra_arrays`
+  * A `list` of `list` or `tuple` containing extra arrays.
+* `index`
+  * An `int` specifying a `tuple` in the event record.
 
+#### Methods
+* `record( event, time )`
+  * Append a `(time, event)` `tuple` to the end of the event record.
+* `record_extra( event, time, tuple_extra )`
+  * Append a `(time, event, tuple_extra)` `tuple` to the end of the event record.
+  * For example, suppose `tuple_extra = ( 1, 2 )`, then `(time, event, 1, 2)` is appended to the event record.
+* `set_end_date()`
+  * Set the end date and end time of the event record as the current time.
+* `set_start_date()`
+  * Set the start date and start time of the event record as the current time.
+* `save_csv( directory, extra_array_names, extra_arrays )
+  * `directory` defaults to `None`. If `None`, the event record is saved to the directory in `CABmanager`. Otherwise, the event record is saved in `directory`.
+  * The lists in `extra_arrays` are written in a column at the end of the event record, with headers specified by `extra_array_names`.
+* `delete( index )`
+  * `index` defaults to `None. If `None`, delete the last entry in the event record. Otherwise delete the `index`th entry in the event record.
 
 ### Notes
 * We define the `self.event_record` as a list of tuples instead of having separate lists for the event and the time. This is because constructing and appending a tuple is faster than two appends.
