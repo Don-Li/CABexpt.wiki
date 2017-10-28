@@ -50,7 +50,6 @@ Inherits from `stimulus_operandum`. Used for managing outputs (i.e. keylights an
 * `pigpio_pi`  
   * A `pigpio.pi` object or a `CABmanager` object.
 
-
 ### Attributes  
 All attributes are inherited from `stimulus_operandum`.  
 
@@ -83,10 +82,47 @@ All attributes are inherited from `stimulus_operandum`.
 ### Description  
 Inherits from `stimulus_operandum`. Used for managing inputs (i.e. response keys).
 
+### Initialisation
+* `operandum( definition_dict, pigpio_pi, bounce, clock )`
+
+### Arguments
+* `definition_dict`
+  * A `dict` that maps stimulus names to GPIO pin numbers.
+* `pigpio_pi`
+  * A `pigpio.pi` object or a `CABmanager` object.
+
 ### Attributes
+* `self.name_to_number`
+  * Inherited from `stimulus_operandum`.
+* `self.number_to_name`
+  * Inherited from `stimulus_operandum`.
+* `self.status`
+  * Inherited from `stimulus_operandum`. Not used in `operandum`.
+* `self.bounce`
+  * Key bounce filter in milliseconds.
+* `self.monitor`
+  * Holds callback functions for inputs.
+* `self.key_on`
+  * `None` is no key has been pressed. Otherwise, a `str` naming the key that was pressed.
+* `self.clock`
+  * A `clock` object for recording the time.
+
 
 ### Methods  
+#### Method arguments
+None of the `operandum` methods have arguments.
 
+#### Methods
+* `teardown()`
+  * Calls `.cancel()` for all callbacks in `self.monitor`. Turns off all inputs.
+* `key_reset()`
+  * Set `self.key_on` to `None`
+* `callback( gpio, level, tick )`
+  * This is the callback associated with each input. Contained in `self.monitor`. When the callback is triggered, sets the `self.key_on` to a `str` naming the input that was activated, and updates the time in the `self.clock` slot.
+* `key_pressed()`
+  * Returns the `True` if `self.key_on != None`.
+* `get_key()`
+  * Returns the value of `self.key_on`
 
 ---
 ---
