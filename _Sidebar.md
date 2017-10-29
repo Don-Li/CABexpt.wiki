@@ -12,5 +12,4 @@
 
 # Canonical files  
 * [log.txt](log.txt)  
-* [*.expt](*.expt)
 
